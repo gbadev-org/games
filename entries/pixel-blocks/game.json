@@ -1,0 +1,36 @@
+{
+    "$schema": "https://raw.githubusercontent.com/gbdev/database/refs/heads/master/schemas/game-schema-d5.json",
+    "slug": "pixel-blocks",
+    "title": "Pixel Blocks",
+    "developer": {
+        "name": "GaceusGames",
+        "link": "https://gaceusgames.itch.io"
+    },
+    "platform": "GBA",
+    "typetag": "game",
+    "date": "2026-12-27",
+    "description": "A falling-block puzzle game, ported to the Game Boy Advance from the author's own game for browsers, Windows and Android. Pieces of different sizes, from a single block up to five, drop into the playfield, and filling a line clears it. Markers show where the current piece will land, and the side panels show the next piece, the score, the best score, the lines cleared and the level.\n\nControls: Left and Right move the piece, A turns it, B drops it, and Start begins and pauses the game.",
+    "tags": [
+        "arcade",
+        "puzzle",
+        "falling-block"
+    ],
+    "website": "https://gaceusgames.itch.io/pixel-blocks",
+    "files": [
+        {
+            "filename": "pixel-blocks.gba",
+            "playable": true,
+            "default": true
+        }
+    ],
+    "screenshots": [
+        "title.png",
+        "gameplay.png",
+        "cover.png"
+    ],
+    "ai_disclosure": {
+        "code": "generated",
+        "assets": "generated",
+        "toolchain": true
+    }
+}
